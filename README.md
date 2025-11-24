@@ -39,20 +39,6 @@ file.upload-dir=uploads
 
 Works with Spring Boot 4.0+ (new dispatcher, new error handling system).
 
-Project Structure
-src/main/java/com/fileupload/fileupload
-├── Controller
-│    └── FileController.java
-├── service
-│    └── FileStorageService.java
-└── FileuploadApplication.java
-
-src/main/resources
-└── application.properties
-
-uploads/
-└── <saved files>
-
 
 
  API Testing
