@@ -1,4 +1,4 @@
-Project Name: fileupload
+Project Name: fileupload and download
 
 A simple Spring Boot application that supports:
 
